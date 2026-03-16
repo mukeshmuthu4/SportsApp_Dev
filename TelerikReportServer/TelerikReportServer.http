@@ -1,0 +1,6 @@
+@TelerikReportServer_HostAddress = http://localhost:5218
+
+GET {{TelerikReportServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                   xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel.Entry"
+                   x:DataType="viewmodel:ResultViewModel"
+                   x:Class="ACS.Sports.App.Pages.Entry.Result"
+                   xmlns:controls="clr-namespace:ACS.Sports.App.Controls"
+                   Title="Result Entry">
+
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="10,20,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Competition"/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="competitionEntry"
+                             SelectedItem="{Binding SelectedCompetitionID, Mode=TwoWay}"
+                             ItemsSource="{Binding competitionID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             DisplayMemberPath="CompetitionName"
+                             IsEditable="True"  
+                             SelectionChanged="OnCompetitionSelectionChanged"/>
+
+        <Label Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Game"/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="gameEntry"
+                             SelectedItem="{Binding SelectedGameID, Mode=TwoWay}"
+                             ItemsSource="{Binding GameID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             DisplayMemberPath="GameName"
+                             IsEditable="True"
+                             SelectionChanged="OnGameSelectionChanged"/>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Age Group"/>
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="ageGroupEntry"
+                             SelectedItem="{Binding SelectedAgeGroupID, Mode=TwoWay}"
+                             ItemsSource="{Binding AgeGroupID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True"
+                             SelectionChanged="OnAgeGroupSelectionChanged"/>
+
+        <Label Grid.Row="2" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Gender"/>
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="genderEntry"
+                             SelectedItem="{Binding SelectedGender, Mode=TwoWay}"
+                             ItemsSource="{Binding GenderList}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True"
+                             SelectionChanged="OnGenderSelectionChanged"/>
+
+        <Label Grid.Row="4" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Event Date"/>
+        <controls:CustomDatePickerView
+              SelectedDate="{Binding EventDate, Mode=TwoWay}" 
+              Grid.Row="5" Grid.Column="0" HorizontalOptions="FillAndExpand"
+              x:Name="endDatePicker"/>
+
+        <Label Grid.Row="4" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="MR"/>
+        <telerik:RadEntry Grid.Row="5" Grid.Column="1"
+                          Text="{Binding MREntry, Mode=TwoWay}" 
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="ageGroupNameEntry"/>
+
+        <Label Grid.Row="6" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Event No"/>
+        <telerik:RadEntry Grid.Row="7" Grid.Column="0"
+                          Style="{StaticResource defaultRadEntry}"
+                          Text="{Binding EventNo, Mode=TwoWay}" 
+                          x:Name="heatsEntry"/>
+
+        <Label Grid.Row="6" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="NR"/>
+        <telerik:RadEntry Grid.Row="7" Grid.Column="1"
+                          Text="{Binding NREntry, Mode=TwoWay}" 
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="ageGroupNRNameEntry"/>
+
+        <telerik:RadDataGrid x:Name="resultDetailsGrid"
+                             Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="2"
+                             ItemsSource="{Binding FilteredResults}"
+                             UserEditMode="Cell"
+                             UserGroupMode="Enabled"
+                             UserFilterMode="Enabled"
+                             AutoGenerateColumns="False">
+            <telerik:RadDataGrid.Columns>
+                <!-- Hidden columns -->
+                <telerik:DataGridTextColumn PropertyName="CompetitionName" HeaderText="Competition" IsVisible="False"/>
+                <telerik:DataGridTextColumn PropertyName="GameName" HeaderText="Game" IsVisible="False"/>
+                <telerik:DataGridTextColumn PropertyName="AgeGroupName" HeaderText="Age Group" IsVisible="False"/>
+                <telerik:DataGridTextColumn PropertyName="Gender" HeaderText="Gender" IsVisible="False"/>
+                <telerik:DataGridTextColumn PropertyName="ResultID" HeaderText="ResultID" IsVisible="False"/>
+                <telerik:DataGridTextColumn PropertyName="ParticipantID" HeaderText="ParticipantID" IsVisible="False"/>
+
+                <!-- Visible columns in specified order -->
+                <telerik:DataGridTextColumn PropertyName="ParticipantCode" HeaderText="Participant Code" CanUserEdit="False"/>
+                <telerik:DataGridTextColumn PropertyName="ParticipantName" HeaderText="Participant Name" CanUserEdit="False"/>
+                <telerik:DataGridTextColumn PropertyName="FatherName" HeaderText="Father Name" CanUserEdit="False"/>
+                <telerik:DataGridTextColumn PropertyName="Data" HeaderText="{Binding DataColumnTitle}" IsVisible="{Binding ShowData}" Width="120"/>
+                <telerik:DataGridTextColumn PropertyName="Distance" HeaderText="Distance" IsVisible="{Binding ShowPosition}" CanUserEdit="True" Width="120" />
+                <telerik:DataGridNumericalColumn PropertyName="Position" HeaderText="Position" IsVisible="{Binding ShowPosition}" CanUserEdit="True"/>
+                <telerik:DataGridNumericalColumn PropertyName="Hour" HeaderText="Hour" IsVisible="{Binding ShowTime}" CanUserEdit="True"/>
+                <telerik:DataGridNumericalColumn PropertyName="Minute" HeaderText="Minute" IsVisible="{Binding ShowTime}" CanUserEdit="True"/>
+                <telerik:DataGridNumericalColumn PropertyName="MSecond" HeaderText="Msec" IsVisible="{Binding ShowMsec}"/>
+                <telerik:DataGridTextColumn PropertyName="BipNo" HeaderText="Bip Number" IsVisible="{Binding ShowBipNo}"/>
+                <telerik:DataGridTextColumn PropertyName="Wind" HeaderText="Wind"/>
+                <telerik:DataGridTextColumn PropertyName="Perfomance" HeaderText="Performance"/>
+                <telerik:DataGridTextColumn PropertyName="HeatsNo" HeaderText="Heats No"/>
+                <telerik:DataGridTextColumn PropertyName="Trials" HeaderText="Trials"/>
+                <telerik:DataGridTextColumn PropertyName="CertificateNo" HeaderText="Certificate No"/>
+                <telerik:DataGridTextColumn PropertyName="PreviousRecord" HeaderText="Previous Record"/>
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>
+
+        <Grid Grid.Row="9" Grid.Column="1" ColumnDefinitions="*,*,*,*" HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" ColumnSpacing="20" Padding="10">
+            <Button Grid.Column="0"
+                    Text="New"
+                    Command="{Binding NewCommand}"
+                    BackgroundColor="DarkBlue"
+                    WidthRequest="100"
+                    CornerRadius="7"
+                    TextColor="White"
+                    HorizontalOptions="Start"/>
+            <Button x:Name="clearButton" Grid.Column="1"
+                    Command="{Binding ClearResultModelCommand}"
+                    Text="Clear"
+                    WidthRequest="100"
+                    VerticalOptions="Center"
+                    HorizontalOptions="CenterAndExpand"
+                    Style="{StaticResource secondryButton}"/>
+            <Button x:Name="printButton" Grid.Column="2"
+                    Command="{Binding PrintResultsCommand}"
+                    Text="Print"
+                    WidthRequest="100"
+                    VerticalOptions="Center"
+                    HorizontalOptions="CenterAndExpand"
+                    Style="{StaticResource primaryButton}"/>
+            <Button x:Name="saveButton" Grid.Column="3"
+                    Command="{Binding ValidationCommand}"
+                    Text="Save"
+                    WidthRequest="100"
+                    VerticalOptions="Center"
+                    HorizontalOptions="CenterAndExpand"
+                    Style="{StaticResource tertiary}"/>
+        </Grid>
+    </Grid>
+</local:ACSBasePage>

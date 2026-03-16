@@ -1,0 +1,307 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFrameworks>net8.0-windows10.0.22621.0</TargetFrameworks>
+		<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net8.0-windows10.0.22621.0</TargetFrameworks>
+		<!--<TargetFrameworks>net7.0-android;net7.0-ios;net7.0-maccatalyst</TargetFrameworks>
+		<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net7.0-windows10.0.19041.0</TargetFrameworks>-->
+		<!-- Uncomment to also build the tizen app. You will need to install tizen by following this: https://github.com/Samsung/Tizen.NET -->
+		<!-- <TargetFrameworks>$(TargetFrameworks);net7.0-tizen</TargetFrameworks> -->
+		<OutputType>Exe</OutputType>
+		<RootNamespace>ACS.Sports.App</RootNamespace>
+		<UseMaui>true</UseMaui>
+		<SingleProject>true</SingleProject>
+		<GenerateAppInstallerFile>true</GenerateAppInstallerFile>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+		<!-- Display name -->
+		<ApplicationTitle>ACS.Sports.App</ApplicationTitle>
+
+		<!-- App Identifier -->
+		<ApplicationId>com.companyname.acs.sports.app</ApplicationId>
+		<ApplicationIdGuid>58717f7c-7c1b-493f-bb56-4c9d5ddd800f</ApplicationIdGuid>
+
+		<!-- Versions -->
+		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+		<ApplicationVersion>1</ApplicationVersion>
+		<WindowsPackageType Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">None</WindowsPackageType>
+
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst'">13.1</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.22621.0</SupportedOSPlatformVersion>
+		<TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.22621.0</TargetPlatformMinVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'tizen'">6.5</SupportedOSPlatformVersion>
+		<GenerateAppInstallerFile>True</GenerateAppInstallerFile>
+		<AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
+		<PackageCertificateThumbprint>6B342318B2EC1190DB874DD21CBDC6BE7FFC1175</PackageCertificateThumbprint>
+		<AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
+		<AppxAutoIncrementPackageRevision>True</AppxAutoIncrementPackageRevision>
+		<AppxSymbolPackageEnabled>False</AppxSymbolPackageEnabled>
+		<GenerateTestArtifacts>True</GenerateTestArtifacts>
+		<AppInstallerUri>D:\WorkSpace\SportsApp\Publish</AppInstallerUri>
+		<HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+		<Platforms>AnyCPU;x64</Platforms>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- App Icon -->
+		<MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#FFFFFF" />
+
+		<!-- Splash Screen -->
+		<MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#512BD4" BaseSize="128,128" />
+
+		<!-- Images -->
+		<MauiImage Include="Resources\Images\*" />
+		<MauiImage Update="Resources\Images\dotnet_bot.svg" BaseSize="168,208" />
+
+		<!-- Custom Fonts -->
+		<MauiFont Include="Resources\Fonts\*" />
+		<MauiXamlResource Include="Themes/Material/MaterialResources.xaml" />
+
+		<!-- Raw Assets (also remove the "Resources\Raw" prefix) -->
+		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Remove="Report Template\GetAbstractParticipantCount.trdp" />
+		<None Remove="Report Template\GetAbstractParticipantList%28EventParticipant%29.trdp" />
+		<None Remove="Report Template\GetCertificate.trdp" />
+		<None Remove="Report Template\GetDistanceCard.trdp" />
+		<None Remove="Report Template\GetDistrictWiseParticipantCount.trdp" />
+		<None Remove="Report Template\GetDistrictWisePointList.trdp" />
+		<None Remove="Report Template\GetEventStatus.trdp" />
+		<None Remove="Report Template\GetHeatsReport.trdp" />
+		<None Remove="Report Template\GetParticipantList.trdp" />
+		<None Remove="Report Template\GetParticipantLists.trdp" />
+		<None Remove="Report Template\GetPointsListDetailed.trdp" />
+		<None Remove="Report Template\GetResultCard.trdp" />
+		<None Remove="Report Template\GetResultDetails.trdp" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Report Template\GetAbstractParticipantCount.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetAbstractParticipantList(EventParticipant).trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Report Template\GetCertificate.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetDistanceCard.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetDistrictWiseParticipantCount.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetDistrictWisePointList.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetEventStatus.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetHeatsReport.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetParticipantList.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetParticipantLists.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetPointsListDetailed.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetResultCard.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Report Template\GetResultDetails.trdp">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\ACS.Sports.DAL\ACS.Sports.DAL.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="Pages\DataLookupView.xaml.cs">
+			<DependentUpon>DataLookupView.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\CityMaster.xaml.cs">
+			<DependentUpon>CityMaster.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Entry\Result.xaml.cs">
+			<DependentUpon>Result.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\DistrictParticipantList.xaml.cs">
+			<DependentUpon>DistrictParticipantList.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\ScoreCard.xaml.cs">
+			<DependentUpon>ScoreCard.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\EventStatus.xaml.cs">
+			<DependentUpon>EventStatus.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\DistrictWisePointsList.xaml.cs">
+			<DependentUpon>DistrictWisePointsList.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\Certificate.xaml.cs">
+			<DependentUpon>Certificate.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\AllParticipantList.xaml.cs">
+			<DependentUpon>AllParticipantList.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\ReportResult.xaml.cs">
+			<DependentUpon>ReportResult.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\Reports\ParticipantList.xaml.cs">
+			<DependentUpon>ParticipantList.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\StateMaster.xaml.cs">
+			<DependentUpon>StateMaster.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SportsSettings.xaml.cs">
+			<DependentUpon>SportsSettings.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\CompetitionMaster.xaml.cs">
+			<DependentUpon>CompetitionMaster.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\ParticipantMaster.xaml.cs">
+			<DependentUpon>ParticipantMaster.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\GamesMaster.xaml.cs">
+			<DependentUpon>GamesMaster.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\AgeGroupMaster.xaml.cs">
+			<DependentUpon>AgeGroupMaster.xaml</DependentUpon>
+		</Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+		<MauiXaml Update="Controls\ACSDatePicker.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Controls\CustomDatePickerView.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\CityMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\ConnectionSetting.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Entry\Result.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\HeatsReport.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\LoginPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\DistrictParticipantList.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\ScoreCard.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\EventStatus.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\DistrictWisePointsList.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\Certificate.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\AllParticipantList.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\ReportResult.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\Reports\ParticipantList.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\SchoolMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\SchoolMasterListView.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\SettingsPassword.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\StateMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\SportsSettings.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\CompetitionMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\MainMenu.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\ParticipantMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\GamesMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\AgeGroupMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\ZoneMaster.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\ZoneMasterListView.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Update="Microsoft.Maui.Controls" Version="9.0.110" />
+	</ItemGroup>
+	<ItemGroup>
+		<MauiFont Update="Resources\Fonts\OpenSans-Regular.ttf">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</MauiFont>
+		<MauiFont Update="Resources\Fonts\OpenSans-Semibold.ttf">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</MauiFont>
+	</ItemGroup>
+	<ItemGroup>
+		<MauiFont Include="Resources\Fonts\TelerikFont.ttf" Alias="TelerikFont" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" Version="1.16.0" />
+		<PackageReference Include="ClosedXML" Version="0.105.0" />
+		<PackageReference Include="CommunityToolkit.Maui" Version="8.0.0" />
+		<PackageReference Include="CommunityToolkit.Maui.Core" Version="8.0.1" />
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.24" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.9" />
+		<PackageReference Include="QuestPDF" Version="2025.7.2" />
+		<PackageReference Include="Syncfusion.Maui.Calendar" Version="31.1.22" />
+		<PackageReference Include="Telerik.FontIcons" Version="4.5.0" />
+		<PackageReference Include="Telerik.Reporting.OpenXmlRendering" Version="19.0.25.313" />
+		<PackageReference Include="Telerik.Reporting.Services.AspNetCore" Version="19.0.25.313" />
+		<PackageReference Include="Telerik.Reporting" Version="19.0.25.313" />
+		<PackageReference Include="Telerik.SvgIcons" Version="4.5.0" />
+		<PackageReference Include="Telerik.UI.for.Maui" Version="7.1.0" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Update="Microsoft.Maui.Controls.Compatibility" Version="9.0.110" />
+	</ItemGroup>
+
+
+</Project>

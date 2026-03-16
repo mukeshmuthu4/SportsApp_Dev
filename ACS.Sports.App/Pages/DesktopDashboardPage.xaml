@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls" 
+                   xmlns:localpiechart="clr-namespace:ACS.Sports.App.ViewModel"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   x:Class="ACS.Sports.App.Pages.DesktopDashboardPage"
+                   xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                   x:DataType="viewmodel:DashboardViewModel"
+                   BackgroundColor="#94C7E6">
+
+    <Grid RowDefinitions="*, 4*" ColumnDefinitions="*" Padding="25" RowSpacing="25">
+        <StackLayout Orientation="Horizontal" Spacing="50">
+            <telerik:RadBorder BackgroundColor="White" CornerRadius="15"  WidthRequest="250" >
+                <Grid RowDefinitions="*,3*, *" ColumnDefinitions="*,2*">
+                    <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"  FontAttributes="None" HorizontalOptions="CenterAndExpand">Participant count</Label>
+
+                    <Image Source="participant.png" Grid.Row="1" Grid.Column="0"   Margin="30,0,0,0" WidthRequest="75" />
+                    <Label Text="{Binding ParticipantCount}" Grid.Row="1" Grid.Column="1"   FontSize="30" FontAttributes="None" Margin="30,0,0,0" HorizontalOptions="StartAndExpand"></Label>
+                </Grid>
+            </telerik:RadBorder>
+
+            <telerik:RadBorder BackgroundColor="White" CornerRadius="15"  WidthRequest="250" >
+                <Grid RowDefinitions="*,3*, *" ColumnDefinitions="*,2*">
+                    <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="None" HorizontalOptions="CenterAndExpand">Competition Count</Label>
+
+                    <Image Source="competition.png" Grid.Row="1" Grid.Column="0"   Margin="30,0,0,0" WidthRequest="50" />
+                    <Label Text="{Binding CompetitionCount}" Grid.Row="1" Grid.Column="1"  FontSize="30" FontAttributes="None" Margin="30,0,0,0" HorizontalOptions="StartAndExpand"></Label>
+                </Grid>
+            </telerik:RadBorder>
+
+            <telerik:RadBorder BackgroundColor="White" CornerRadius="15"  WidthRequest="250" >
+                <Grid RowDefinitions="*,3*, *" ColumnDefinitions="*,2*">
+                    <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="None" HorizontalOptions="CenterAndExpand">Game Count</Label>
+
+                    <Image Source="games.png" Grid.Row="1" Grid.Column="0"   Margin="30,0,0,0" WidthRequest="50" />
+                    <Label Text="{Binding GameMasterCount}" Grid.Row="1" Grid.Column="1"   FontSize="30" FontAttributes="None" Margin="30,0,0,0" HorizontalOptions="StartAndExpand"></Label>
+                </Grid>
+            </telerik:RadBorder>
+
+            <telerik:RadBorder BackgroundColor="White" CornerRadius="15"  WidthRequest="250" >
+                <Grid RowDefinitions="*,3*, *" ColumnDefinitions="*,2*">
+                    <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="None" HorizontalOptions="CenterAndExpand">City Count</Label>
+
+                    <Image Source="smartcity.png" Grid.Row="1" Grid.Column="0"  Margin="30,0,0,0" WidthRequest="50" />
+                    <Label Text="{Binding CityCount}" Grid.Row="1" Grid.Column="1"   FontSize="30" FontAttributes="None" Margin="30,0,0,0" HorizontalOptions="StartAndExpand"></Label>
+                </Grid>
+            </telerik:RadBorder>
+
+            <telerik:RadBorder BackgroundColor="White" CornerRadius="15"  WidthRequest="250" >
+                <Grid RowDefinitions="*,3*, *" ColumnDefinitions="*,2*">
+                    <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="None" HorizontalOptions="CenterAndExpand">State Count</Label>
+
+                    <Image Source="state_master.png" Grid.Row="1" Grid.Column="0"   Margin="30,0,0,0" WidthRequest="50" />
+                    <Label Text="{Binding StateCount}" Grid.Row="1" Grid.Column="1"   FontSize="30" FontAttributes="None" Margin="30,0,0,0" HorizontalOptions="StartAndExpand"></Label>
+                </Grid>
+            </telerik:RadBorder>
+        </StackLayout>
+
+        <Grid Grid.Row="1" Grid.Column="0">
+            <Grid RowDefinitions="*" ColumnDefinitions="*,*,*" ColumnSpacing="25">
+                <telerik:RadBorder Grid.Row="0" Grid.Column="0" CornerRadius="10" BorderThickness="1">
+                    <ScrollView Orientation="Horizontal">
+                    <Grid RowDefinitions="25,*" RowSpacing="10" BackgroundColor="White">
+
+                        <Label Text="Participants" VerticalTextAlignment="Center" HorizontalTextAlignment="Center" HorizontalOptions="Fill"></Label>
+
+                        <telerik:RadCartesianChart Grid.Row="1" BackgroundColor="{AppThemeBinding Light=White}" StyleClass="TelerikTheme">
+                            <telerik:RadCartesianChart.ChartBehaviors>
+                                <telerik:ChartSelectionBehavior DataPointSelectionMode="None" 
+                                                            SeriesSelectionMode="Single" />
+                            </telerik:RadCartesianChart.ChartBehaviors>
+
+                            <telerik:RadCartesianChart.HorizontalAxis>
+                                <telerik:CategoricalAxis LineColor="#A9A9A9" 
+                                                      MajorTickThickness="2" 
+                                                      PlotMode="BetweenTicks" 
+                                                      LabelFitMode="MultiLine" 
+                                                      ShowLabels="True" 
+                                                      MajorTickBackgroundColor="#A9A9A9" />
+                            </telerik:RadCartesianChart.HorizontalAxis>
+
+                            <telerik:RadCartesianChart.VerticalAxis>
+                                <telerik:NumericalAxis LineColor="#A9A9A9" 
+                                                       MajorTickBackgroundColor="#A9A9A9" 
+                                                       Minimum="0" 
+                                                       Maximum="{Binding }"/>
+                            </telerik:RadCartesianChart.VerticalAxis>
+
+                            <telerik:RadCartesianChart.Grid>
+                                <telerik:CartesianChartGrid MajorLinesVisibility="Y" 
+                                                        MajorLineThickness="1" />
+                            </telerik:RadCartesianChart.Grid>
+
+                            <telerik:RadCartesianChart.Series>
+                                <telerik:BarSeries CategoryBinding="Category" 
+                                                ValueBinding="Value" 
+                                                ItemsSource="{Binding GenderData}"
+                                                CombineMode="Cluster" ShowLabels="True" />
+                                <telerik:BarSeries CategoryBinding="Category" 
+                                                ValueBinding="Value"
+                                                ItemsSource="{Binding }" 
+                                                CombineMode="Cluster" ShowLabels="True"/>
+                            </telerik:RadCartesianChart.Series>
+                        </telerik:RadCartesianChart>
+                    </Grid>
+                    </ScrollView>
+                </telerik:RadBorder>
+
+
+                <telerik:RadBorder Grid.Row="0" Grid.Column="1" CornerRadius="10" BorderThickness="1">
+                    <ScrollView Orientation="Horizontal">
+                    <Grid RowDefinitions="25,*" RowSpacing="10" BackgroundColor="White">
+
+                        <Label Text="Competition" VerticalTextAlignment="Center" HorizontalTextAlignment="Center" HorizontalOptions="Fill"></Label>
+
+                        <telerik:RadCartesianChart Grid.Row="1" BackgroundColor="{AppThemeBinding Light=White}" StyleClass="TelerikTheme">
+                            <telerik:RadCartesianChart.ChartBehaviors>
+                                <telerik:ChartSelectionBehavior DataPointSelectionMode="None" 
+                                                            SeriesSelectionMode="Single" />
+                            </telerik:RadCartesianChart.ChartBehaviors>
+
+                            <telerik:RadCartesianChart.HorizontalAxis>
+                                <telerik:CategoricalAxis LineColor="#A9A9A9" 
+                                                      MajorTickThickness="2" 
+                                                      PlotMode="BetweenTicks" 
+                                                      LabelFitMode="MultiLine" 
+                                                      ShowLabels="True" 
+                                                      MajorTickBackgroundColor="#A9A9A9" />
+                            </telerik:RadCartesianChart.HorizontalAxis>
+
+                            <telerik:RadCartesianChart.VerticalAxis>
+                                <telerik:NumericalAxis LineColor="#A9A9A9" 
+                                                    MajorTickBackgroundColor="#A9A9A9" 
+                                                    Minimum="0" 
+                                                       Maximum="{Binding MaxCompetitionTypeValue}"/>
+                            </telerik:RadCartesianChart.VerticalAxis>
+
+                            <telerik:RadCartesianChart.Grid>
+                                <telerik:CartesianChartGrid MajorLinesVisibility="Y" 
+                                                        MajorLineThickness="1" />
+                            </telerik:RadCartesianChart.Grid>
+
+                            <telerik:RadCartesianChart.Series>
+                                <telerik:BarSeries CategoryBinding="CompetitionTypeName" 
+                                                ValueBinding="Count" 
+                                                ItemsSource="{Binding CompetitionTypeData}"
+                                                CombineMode="Cluster" ShowLabels="True" />
+                                <telerik:BarSeries CategoryBinding="Category" 
+                                                ValueBinding="Value"
+                                                ItemsSource="{Binding }" 
+                                                CombineMode="Cluster" ShowLabels="True"/>
+                            </telerik:RadCartesianChart.Series>
+                        </telerik:RadCartesianChart>
+                    </Grid>
+                    </ScrollView>
+                </telerik:RadBorder>
+
+
+                <telerik:RadBorder Grid.Row="0" Grid.Column="2" CornerRadius="10" BorderThickness="1">
+                    <ScrollView Orientation="Horizontal">
+                    <Grid RowDefinitions="25,*" RowSpacing="10" BackgroundColor="White">
+
+                        <Label Text="Age" VerticalTextAlignment="Center" HorizontalTextAlignment="Center" HorizontalOptions="Fill"></Label>
+
+                        <telerik:RadCartesianChart Grid.Row="1" BackgroundColor="{AppThemeBinding Light=White}" StyleClass="TelerikTheme">
+                            <telerik:RadCartesianChart.ChartBehaviors>
+                                <telerik:ChartSelectionBehavior DataPointSelectionMode="None" 
+                                                            SeriesSelectionMode="Single" />
+                            </telerik:RadCartesianChart.ChartBehaviors>
+
+                            <telerik:RadCartesianChart.HorizontalAxis>
+                                <telerik:CategoricalAxis LineColor="#A9A9A9" 
+                                                      MajorTickThickness="2" 
+                                                       PlotMode="BetweenTicks"
+                                                      LabelFitMode="MultiLine" 
+                                                      MajorTickBackgroundColor="#A9A9A9" GapLength="0.5"/>
+                            </telerik:RadCartesianChart.HorizontalAxis>
+
+                            <telerik:RadCartesianChart.VerticalAxis>
+                                <telerik:NumericalAxis LineColor="#A9A9A9" 
+                                                    MajorTickBackgroundColor="#A9A9A9" 
+                                                    Minimum="0" 
+                                                       Maximum="{Binding MaxAgeGroupValue}" />
+                            </telerik:RadCartesianChart.VerticalAxis>
+
+                            <telerik:RadCartesianChart.Grid>
+                                <telerik:CartesianChartGrid MajorLinesVisibility="Y" 
+                                                        MajorLineThickness="1" />
+                            </telerik:RadCartesianChart.Grid>
+
+                            <telerik:RadCartesianChart.Series>
+                                <telerik:BarSeries CategoryBinding="AgeGroupName" 
+                                                ValueBinding="Count" 
+                                                ItemsSource="{Binding AgeGroupData}"
+                                                CombineMode="Cluster" ShowLabels="True" />
+                                <telerik:BarSeries CategoryBinding="Category" 
+                                                ValueBinding="Value"
+                                                ItemsSource="{Binding }" 
+                                                CombineMode="Cluster" ShowLabels="True"/>
+                            </telerik:RadCartesianChart.Series>
+                        </telerik:RadCartesianChart>
+                    </Grid>
+                    </ScrollView>
+                </telerik:RadBorder>
+
+            </Grid>
+        </Grid>
+
+    </Grid>
+
+</local:ACSBasePage>

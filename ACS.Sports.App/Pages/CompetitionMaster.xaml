@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                    x:DataType="viewmodel:CompetitionMasterViewModel"
+                  x:Class="ACS.Sports.App.Pages.CompetitionMaster"
+                   Title="Competition Master"
+                    xmlns:controls="clr-namespace:ACS.Sports.App.Controls">
+
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="10,20,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Competition Code *"/>
+        <telerik:RadEntry Grid.Row="1" Grid.Column="0"
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="competitionCodeEntry"
+                          Text="{Binding CompetitionCode}" TextChanged="CompetitionCodeEntry_TextChanged"
+                          MaxLength="50" Focused="CompetitionCodeEntry_Focused" Completed="CompetitionCodeEntry_Completed"/>
+
+        <Label Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Competition Name *"/>
+        <telerik:RadEntry Grid.Row="1" Grid.Column="1"
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="competitionNameEntry"
+                          Text="{Binding CompetitionName}" 
+                          MaxLength="50"  Completed="CompetitionNameEntry_Completed"/>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Competition Type *"/>
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="0" HeightRequest="40"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="competitionTypeEntry"
+                             SelectedItem="{Binding SelectedcompetitionTypeID}"
+                             ItemsSource="{Binding competitionTypeID}"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <StackLayout Grid.Row="2" Grid.Column="1"   Orientation="Horizontal" HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand" Spacing="0" Padding="5">
+
+        <Label Grid.Row="2" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Start Date "/>
+       
+
+        <Label Grid.Row="4" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="End Date "/>
+      
+        
+        </StackLayout>
+
+                   <!--<DatePicker  Grid.Row="3" Grid.Column="1"
+                     Date="{Binding StartDate}"
+                     WidthRequest="300"
+                     HorizontalOptions="StartAndExpand"
+                    x:Name="startDatePicker">
+        </DatePicker>-->
+            
+            <!--<DatePicker  Grid.Row="5" Grid.Column="0"
+                     Date="{Binding EndDate}"
+                     WidthRequest="300"
+                     HorizontalOptions="StartAndExpand"
+                    x:Name="endDatePicker">
+                    </DatePicker>-->
+        <Grid Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2"
+      ColumnDefinitions="Auto,Auto"
+      ColumnSpacing="20"
+      HorizontalOptions="FillAndExpand"
+      VerticalOptions="CenterAndExpand"
+      Padding="5">
+
+            <controls:CustomDatePickerView
+        x:Name="startDatePicker" WidthRequest="435"
+        SelectedDate="{Binding StartDate}"
+        HorizontalOptions="FillAndExpand"
+        Grid.Column="0"/>
+
+            <controls:CustomDatePickerView
+        x:Name="endDatePicker" WidthRequest="435"
+        SelectedDate="{Binding EndDate}"
+        HorizontalOptions="FillAndExpand"
+        Grid.Column="1"/>
+
+        </Grid>
+
+        <Label Grid.Row="4" Grid.Column="0" Text="Event Organizer " HorizontalOptions="StartAndExpand"/>
+        <telerik:RadEntry Grid.Row="5" Grid.Column="0"
+                      Style="{StaticResource defaultRadEntry}"
+                      x:Name="eventOrganizerEntry"
+                      Text="{Binding EventOrganizer}"
+                      MaxLength="100" Completed="EventOrganizerEntry_Completed"/>
+
+        <!-- Event Name -->
+        <Label Grid.Row="4" Grid.Column="1" Text="Event Name " HorizontalOptions="StartAndExpand"/>
+        <telerik:RadEntry Grid.Row="5" Grid.Column="1"
+                      Style="{StaticResource defaultRadEntry}"
+                      x:Name="eventNameEntry"
+                      Text="{Binding EventName}"
+                      MaxLength="100" Completed="EventNameEntry_Completed"/>
+
+        <!-- Venue -->
+        <Label Grid.Row="6" Grid.Column="0" Text="Venue " HorizontalOptions="StartAndExpand"/>
+        <telerik:RadEntry Grid.Row="7" Grid.Column="0"
+                      Style="{StaticResource defaultRadEntry}"
+                      x:Name="venueEntry"
+                      Text="{Binding Venue}"
+                      MaxLength="100" Completed="VenueEntry_Completed"/>
+
+        <!-- Event Date -->
+        <Label Grid.Row="6" Grid.Column="1" Text="Event Date " HorizontalOptions="StartAndExpand"/>
+        <telerik:RadEntry Grid.Row="7" Grid.Column="1"
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="eventDatePicker"
+                          Text="{Binding EventDate}" Completed="EventDatePickerEntry_Completed"/>    
+        <!--<telerik:RadDataGrid Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="4" 
+                      x:Name="competitionMasterDetailsGrid" >
+
+            <telerik:RadDataGrid.Columns>
+                
+
+                <telerik:DataGridTextColumn HeaderText="Game" PropertyName="Game" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="GameDate" PropertyName="GameDate" CanUserEdit="False" Width="250" />
+
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>-->
+        <!--<telerik:RadDataGrid  Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="4" 
+                      ItemsSource="{Binding CompetitionGames}"
+                      x:Name="competitionMasterDetailsGrid" Padding="5"
+              AutoGenerateColumns="False">
+            <telerik:RadDataGrid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnGridTapped" />
+            </telerik:RadDataGrid.GestureRecognizers>
+            <telerik:RadDataGrid.Columns>
+                <telerik:DataGridTextColumn HeaderText="Game"  HeaderStyle="{StaticResource defaultRadDataGridStyle}" 
+                             PropertyName="GameName"
+                             CanUserEdit="False"
+                             Width="250"/>
+                --><!-- Add a Remove button column --><!--
+                <telerik:DataGridTemplateColumn HeaderText="Actions"  HeaderStyle="{StaticResource defaultRadDataGridStyle}" >
+                    <telerik:DataGridTemplateColumn.CellContentTemplate>
+                        <DataTemplate>
+                            <Button Text="Remove" BackgroundColor="Transparent" TextColor="Black" FontAttributes="None" FontSize="12"
+                     Command="{Binding BindingContext.RemoveCommand, Source={x:Reference competitionMasterDetailsGrid}}"
+                     CommandParameter="{Binding .}"
+                     HorizontalOptions="End" />
+                        </DataTemplate>
+                    </telerik:DataGridTemplateColumn.CellContentTemplate>
+                </telerik:DataGridTemplateColumn>
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>-->
+        
+        <Grid Grid.Row="10" Grid.Column="1" ColumnDefinitions="*,*,*" Grid.ColumnSpan="4" HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" ColumnSpacing="20" Padding="10">
+           
+
+            <Button  x:Name="openButton" Grid.Column="0"
+                     Text="Open"
+                      Command="{Binding SearchItemCommand}"
+                     VerticalOptions= "Center"
+                     WidthRequest="100"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}"/>
+
+           <Button  x:Name="clearButton"
+                   Grid.Column="1"
+                     Command="{Binding ClearModelCommand}"
+                     Text="Clear"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" />
+
+         
+
+            <Button  x:Name="saveButton" Grid.Column="2"
+                     Command="{Binding ValidationCommand}"
+                     Text="Save"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />
+            
+            
+            
+         
+
+
+        </Grid>
+
+    </Grid>
+</local:ACSBasePage>

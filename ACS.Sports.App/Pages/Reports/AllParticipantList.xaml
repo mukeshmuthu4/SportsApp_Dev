@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                   x:DataType="viewmodel:AllParticipantListViewModel"
+                   x:Class="ACS.Sports.App.Pages.Reports.AllParticipantList"
+                   xmlns:controls="clr-namespace:ACS.Sports.App.Controls"
+                   Title="All Participant List">
+
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="10,20,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Competition "/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="competitionEntry"
+                             SelectedItem="{Binding SelectedcompetitionID}"
+                             ItemsSource="{Binding competitionID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Game  "/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="gameEntry"
+                             SelectedItem="{Binding SelectedGameID}"
+                             ItemsSource="{Binding GameID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Age Group "/>
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="ageGroupEntry"
+                             SelectedItem="{Binding SelectedAgeGroupID}"
+                             ItemsSource="{Binding AgeGroupID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="2" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Gender "/>
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="gendderEntry"
+                             SelectedItem="{Binding SelectedGender}"
+                             ItemsSource="{Binding GenderList}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="4" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="City "/>
+        <telerik:RadComboBox Grid.Row="5" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="cityEntry"
+                             SelectedItem="{Binding SelectedcityID}"
+                             ItemsSource="{Binding cityID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="4" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="State "/>
+        <telerik:RadComboBox Grid.Row="5" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="stateEntry"
+                             SelectedItem="{Binding SelectedstateID}"
+                             ItemsSource="{Binding stateID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="6" Grid.Column="0" HorizontalOptions="StartAndExpand" Text="Group By "/>
+        <telerik:RadComboBox Grid.Row="7" Grid.Column="0"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="groupByEntry"
+                             SelectedItem="{Binding SelectedGroupBy}"
+                             ItemsSource="{Binding GroupBy}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             IsEditable="True">
+        </telerik:RadComboBox>
+
+
+        <Label Grid.Row="6" Grid.Column="1" HorizontalOptions="StartAndExpand" Text="Added After "/>
+        <controls:CustomDatePickerView
+                   SelectedDate="{Binding AddedAfter}" 
+                   Grid.Row="7" Grid.Column="1"
+                   WidthRequest="500"
+                   HorizontalOptions="StartAndExpand"
+                   x:Name="addedAfterPicker"/>
+        <!--<DatePicker  Grid.Row="7" Grid.Column="1"
+                     Date="{Binding }"
+                     WidthRequest="500"
+                     HorizontalOptions="StartAndExpand"
+                    x:Name="addedAfterPicker">
+        </DatePicker>-->
+
+        <Grid Grid.Row="9" Grid.Column="1" ColumnDefinitions="*,*" HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" ColumnSpacing="20" Padding="10">
+            <!--<Button  x:Name="newButton"
+                     Text="New"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     WidthRequest="100"
+                     Command="{Binding ClearModelCommand}"
+                     Style="{StaticResource secondryButton}"/>
+
+
+            <Button  x:Name="openButton"
+                     Text="Open"
+                     VerticalOptions= "Center"
+                     WidthRequest="100"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}"/>-->
+
+            <Button  x:Name="clearButton" Grid.Column="0"
+                     Command="{Binding ClearModelCommand}"
+                     Text="Clear"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" />
+
+            <Button  x:Name="showReportButton" Grid.Column="1"
+                     Command="{Binding ExportToPdfCommand}"
+                     Text="Show Report"
+                     WidthRequest="150"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+            <!--<Button  x:Name="printButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Print"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+            <Button  x:Name="saveButton"
+                     Command="{Binding ValidationCommand}"
+                     Text="Save"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />-->
+
+            <!--<Button  x:Name="deleteButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Delete"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+
+
+            <Button  x:Name="cancelButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Cancel"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+            <Button  x:Name="closeButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Close"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />-->
+
+
+
+        </Grid>
+
+    </Grid>
+</local:ACSBasePage>

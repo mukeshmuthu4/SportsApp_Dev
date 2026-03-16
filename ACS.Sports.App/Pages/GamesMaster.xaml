@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                    x:DataType="viewmodel:GamesMasterViewModel"
+                   x:Class="ACS.Sports.App.Pages.GamesMaster"
+                   Title="Games Master">
+
+    <Grid RowSpacing="30" ColumnSpacing="20" Padding="10,20,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Game Code :"/>
+        <telerik:RadEntry Grid.Row="0" Grid.Column="1"
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="gameCodeEntry"
+                          Text="{Binding GameCode}"  TextChanged="GameCodeEntry_TextChanged"
+                          MaxLength="50"  Focused="GameCodeEntry_Focused" Completed="GameCodeEntry_Completed"/>
+
+        <Label Grid.Row="1" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Game Name :"/>
+        <telerik:RadEntry Grid.Row="1" Grid.Column="1"
+                          Style="{StaticResource defaultRadEntry}"
+                          x:Name="gameNameEntry"
+                          Text="{Binding GameName}" 
+                          MaxLength="50" Completed="GameNameEntry_Completed"/>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Result Type :"/>
+        <telerik:RadComboBox Grid.Row="2" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="resultTypeEntry"
+                             SelectedItem="{Binding SelectedResultType}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                             ItemsSource="{Binding ResultType}">
+        </telerik:RadComboBox>
+
+
+        <Grid Grid.Row="5"  ColumnDefinitions="*,*,*,*" Grid.Column="1" HorizontalOptions="EndAndExpand" Grid.ColumnSpan="4" ColumnSpacing="20"  Padding="10">
+
+            <Button  x:Name="openButton" Grid.Column="0"
+                     Text="Open"
+                      Command="{Binding SearchItemCommand}"
+                     VerticalOptions= "Center"
+                     WidthRequest="100"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}"/>
+
+            <Button  x:Name="clearButton" Grid.Column="1"
+                     Command="{Binding ClearModelCommand}"
+                     Text="Clear"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" />
+
+            <Button  x:Name="printButton" Grid.Column="2"
+                     Command="{Binding PrintGamesCommand}"
+                     Text="Print"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+            <Button  x:Name="saveButton" Grid.Column="3"
+                     Command="{Binding ValidationCommand}"
+                     Text="Save"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />
+
+            <!--<Button  x:Name="deleteButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Delete"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+
+
+            <Button  x:Name="cancelButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Cancel"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />
+
+            <Button  x:Name="closeButton"
+                     Command="{Binding RemoveSelectedItemsCommand}"
+                     Text="Close"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource primaryButton}" />-->
+
+
+
+        </Grid>
+
+    </Grid>
+</local:ACSBasePage>

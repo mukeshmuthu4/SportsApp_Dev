@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+             xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+             xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+             xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+             x:DataType="viewmodel:SchoolMasterViewModel"
+             x:Class="ACS.Sports.App.Pages.SchoolMaster"
+             Title="SchoolMaster">
+    <Grid RowSpacing="30" ColumnSpacing="20" Padding="10,20,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Zone *"/>
+        <telerik:RadComboBox Grid.Row="0" Grid.Column="1"
+                           Style="{StaticResource defaultRadComboBox}"
+                           x:Name="ZoneEntry"
+                           SelectedItem="{Binding SelectedZone}"
+                           ItemsSource="{Binding zoneID}"
+                           IsFilteringEnabled="True"
+                          SearchMode="Contains"
+                          OpenOnFocus="True"
+                           IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="1" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="School Name *"/>
+        <telerik:RadEntry Grid.Row="1" Grid.Column="1"
+                      Style="{StaticResource defaultRadEntry}"
+                      x:Name="schoolNameEntry"
+                      Text="{Binding SchoolName}" 
+                      MaxLength="50" Completed="SchoolNameEntry_Completed"/>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="School Short Name *"/>
+        <telerik:RadEntry Grid.Row="2" Grid.Column="1"
+                      Style="{StaticResource defaultRadEntry}"
+                      x:Name="schoolshortNameEntry"
+                      Text="{Binding SchoolshortName}" 
+                      MaxLength="30" Completed="SchoolShortNameEntry_Completed"/>
+
+
+        <Grid Grid.Row="4" ColumnDefinitions="*,*,*,*" Grid.Column="1" HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" ColumnSpacing="20" Padding="10">
+
+            <Button  x:Name="openButton" Grid.Column="0"
+                 Text="Open"
+                  Command="{Binding SearchItemCommand}"
+                 VerticalOptions= "Center"
+                 WidthRequest="100"
+                 HorizontalOptions= "CenterAndExpand"
+                 Style="{StaticResource tertiary}"/>
+
+            <Button  x:Name="clearButton" Grid.Column="1"
+                 Command="{Binding ClearModelCommand}"
+                 Text="Clear"
+                 WidthRequest="100"
+                 VerticalOptions= "Center"
+                 HorizontalOptions= "CenterAndExpand"
+                 Style="{StaticResource secondryButton}" />
+
+            <!--<Button  x:Name="printButton" Grid.Column="2"
+                 Command="{Binding PrintStatesCommand}"
+                 Text="Print"
+                 WidthRequest="100"
+                 VerticalOptions= "Center"
+                 HorizontalOptions= "CenterAndExpand"
+                 Style="{StaticResource primaryButton}" />-->
+
+            <Button  x:Name="saveButton" Grid.Column="3"
+                 Command="{Binding ValidationCommand}"
+                 Text="Save"
+                 WidthRequest="100"
+                 VerticalOptions= "Center"
+                 HorizontalOptions= "CenterAndExpand"
+                 Style="{StaticResource tertiary}" />
+
+        </Grid>
+
+    </Grid>
+    </local:ACSBasePage>

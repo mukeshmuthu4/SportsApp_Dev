@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                   x:DataType="viewmodel:DataLookupViewModel"
+                   x:Class="ACS.Sports.App.Pages.DataLookupView"
+                   Title="Age Group List ">
+    
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="5,30,5,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="50"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Text="Search :">
+        </Label>
+        
+        <SearchBar Grid.Row="0" Grid.Column="1"
+                   x:Name="searchBar"
+                   Text="{Binding SearchText}"/>
+
+        <!--<telerik:RadDataGrid Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" 
+                             x:Name="AgeGroupViewDetailsGrid"
+                             ItemsSource="{Binding LookupList}"
+                             SelectionChanged="AgeGroupViewDetailsGrid_SelectionChanged"
+                             UserEditMode="None">
+            <telerik:RadDataGrid.Columns>
+                
+            </telerik:RadDataGrid.Columns>
+            
+        </telerik:RadDataGrid>-->
+        <telerik:RadDataGrid Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" 
+                             x:Name="AgeGroupViewDetailsGrid"
+                              SelectionChanged="AgeGroupViewDetailsGrid_SelectionChanged"
+                             ItemsSource="{Binding LookupList}"
+                              UserEditMode="None"
+                             AutoGenerateColumns="False"
+                             SelectionUnit="Row"
+                             SelectionMode="Multiple"
+                             UserGroupMode="Enabled">
+          
+            <telerik:RadDataGrid.Columns>
+                
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>
+
+        <StackLayout Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="4" Orientation="Horizontal" HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand" Spacing="50" Padding="5">
+            <Button  x:Name="openButton"
+                     Command="{Binding OpenItemCommand}"
+                     Text="Open"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />
+
+            <Button  x:Name="closeButton"
+                     Command="{Binding ClosePageCommand}"
+                     Text="Close"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" />
+            
+
+        </StackLayout>
+    </Grid>
+</local:ACSBasePage>

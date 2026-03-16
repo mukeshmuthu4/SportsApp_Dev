@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                   x:Class="ACS.Sports.App.Pages.CompetitionMasterListView"
+                   Title="Competition Master List">
+    
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="5,30,5,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+
+
+        <Label Grid.Row="0" Grid.Column="0" Text="Search :">
+        </Label>
+        
+        <SearchBar Grid.Row="0" Grid.Column="1"
+                   x:Name="searchBar"
+                   SearchCommand="{Binding  }"
+                   Text="{Binding  }"/>
+
+        <!--<StackLayout Grid.Row="0" Grid.Column="1"  Orientation="Horizontal" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+            
+            <SearchBar x:Name="searchBar" Text="{Binding SearchItems}" Placeholder="Search" />
+            <ListView x:Name="dataListView" ItemsSource="{Binding LoadSearch}">
+                
+            </ListView>
+        </StackLayout>-->
+        
+        <!--<telerik:RadAutoComplete Grid.Row="0" Grid.Column="1" 
+                          CompletionMode="Contains"
+                          MinimumWidthRequest="300" 
+                          HorizontalOptions="FillAndExpand"
+                          x:Name="searchPicker"
+                          ItemsSource="{Binding SearchItemCommand}"
+                          SuggestionItemSelected="searchPicker_SuggestionItemSelected"
+                          Style="{StaticResource defaultRadAutoComplete}">
+        </telerik:RadAutoComplete>-->
+
+        <telerik:RadDataGrid Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" 
+                             x:Name="competitionMasterViewDetailsGrid"
+                             ItemsSource="{Binding NewItemList}">
+
+            <telerik:RadDataGrid.Columns>
+
+
+                <telerik:DataGridTextColumn HeaderText="Competition Code" PropertyName="CompetitionCode" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Competition Name" PropertyName="CompetitionName" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Competition Type" PropertyName="CompetitionTypeID" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Start Date" PropertyName="StartDate" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="End Date" PropertyName="EndDate" CanUserEdit="False" Width="250" />
+
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>
+
+        <StackLayout Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="4" Orientation="Horizontal" HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand" Spacing="50" Padding="5">
+          
+
+            <Button  x:Name="openButton"
+                     Command="{Binding }"
+                     Text="Open"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />
+
+
+            <Button  x:Name="closeButton"
+                     Command="{Binding }"
+                     Text="Close"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" /> 
+           
+            
+            
+
+        </StackLayout>
+
+    </Grid>
+</local:ACSBasePage>

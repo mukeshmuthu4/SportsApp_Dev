@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+                   xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+                   xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+                    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+                   x:DataType="viewmodel:ParticipantMasterViewModel"
+                   x:Class="ACS.Sports.App.Pages.ParticipantMasterListView"
+                   Title="Participant Master List">
+    
+    <Grid RowSpacing="20" ColumnSpacing="20" Padding="5,30,5,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+
+
+        <Label Grid.Row="0" Grid.Column="0" Text="Search :">
+        </Label>
+
+        <SearchBar Grid.Row="0" Grid.Column="1"
+                   x:Name="searchBar"
+                   SearchCommand="{Binding  }"
+                   Text="{Binding  }"/>
+
+        <telerik:RadDataGrid Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" 
+                             x:Name="participanttMsterDetailsGrid"
+                             ItemsSource="{Binding NewItemList}">
+
+            <telerik:RadDataGrid.Columns>
+
+
+                <telerik:DataGridTextColumn HeaderText="Participant Code" PropertyName="ParticipantCode" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Participant Name" PropertyName="ParticipantName" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Father Name" PropertyName="FatherName" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Group ID" PropertyName="GroupID" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Date Of Birth" PropertyName="DOB" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Gender" PropertyName="Gender" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Mobile No" PropertyName="MobileNo" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Address 1" PropertyName="Address1" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Address 2" PropertyName="Address2" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Area" PropertyName="Area" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Country" PropertyName="Country" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Competition ID" PropertyName="CompetitionID" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Created Date" PropertyName="CreatedDate" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="School" PropertyName="School" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Standard Name" PropertyName="StandardName" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Admission No" PropertyName="AdmissionNo" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="Photo No" PropertyName="PhotoNo" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="City ID" PropertyName="CityID" CanUserEdit="False" Width="250" />
+                <telerik:DataGridTextColumn HeaderText="State ID" PropertyName="StateID" CanUserEdit="False" Width="250" />
+
+
+            </telerik:RadDataGrid.Columns>
+        </telerik:RadDataGrid>
+
+        <StackLayout Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="4" Orientation="Horizontal" HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand" Spacing="50" Padding="5">
+          
+
+            <Button  x:Name="openButton"
+                     Command="{Binding }"
+                     Text="Open"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource tertiary}" />
+
+
+            <Button  x:Name="closeButton"
+                     Command="{Binding }"
+                     Text="Close"
+                     WidthRequest="100"
+                     VerticalOptions= "Center"
+                     HorizontalOptions= "CenterAndExpand"
+                     Style="{StaticResource secondryButton}" /> 
+           
+            
+            
+
+        </StackLayout>
+
+    </Grid>
+</local:ACSBasePage>

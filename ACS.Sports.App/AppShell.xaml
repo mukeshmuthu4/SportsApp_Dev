@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ACS.Sports.App.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+    xmlns:reportview="clr-namespace:ACS.Sports.App.Pages.ReportView"
+    xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+    xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+    x:DataType="viewmodel:CurrentSessionViewModel"
+
+    NavigationPage.HasBackButton="False"
+    Shell.TabBarIsVisible="False"
+    Shell.FlyoutBehavior="Flyout"
+    FlyoutBackgroundColor="#B8E4FF"
+
+    Shell.BackgroundColor="#31ADE3"
+    Shell.ForegroundColor="White"
+    Shell.TitleColor="White"
+    Shell.DisabledColor="Gray"
+    Shell.UnselectedColor="White"
+    Shell.NavBarHasShadow="False">
+
+    <!-- ✅ Flyout Header -->
+    <Shell.FlyoutHeader>
+        <Grid RowDefinitions="75,75">
+            <Grid BackgroundColor="#31ADE3" ColumnDefinitions="*,2*">
+                <Label Text="Sports App"
+                       FontAttributes="Bold"
+                       FontSize="16"
+                       HorizontalOptions="Center"
+                       TextColor="White"/>
+            </Grid>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <!-- ✅ Login Page (hidden in flyout) -->
+    <ShellContent Title="Login"
+                  FlyoutItemIsVisible="False"
+                  Shell.FlyoutBehavior="Disabled"
+                  Route="LoginPage">
+        <local:LoginPage/>
+    </ShellContent>
+
+    <!-- ✅ Dashboard Page -->
+    <ShellContent Title="Dashboard"
+                  ContentTemplate="{DataTemplate local:DesktopDashboardPage}"
+                  Route="DesktopDashboardPage" />
+
+    <!-- ✅ Custom Flyout Menu -->
+    <Shell.FlyoutContentTemplate>
+        <DataTemplate>
+            <ScrollView>
+                <VerticalStackLayout Padding="10" Spacing="10">
+               
+                    <!-- Masters Section -->
+                    <toolkit:Expander >
+                        <toolkit:Expander.Header>
+                            <Label Text="Masters" FontAttributes="Bold" FontSize="16" Padding="0,0,0,20" />
+                        </toolkit:Expander.Header>
+                        <VerticalStackLayout Padding="10,0" Spacing="6">
+                            <Button Text="Age Group Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnAgeGroupMasterClicked"/>
+                            <Button Text="Games Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnGamesMasterClicked"/>
+                            <Button Text="Competition Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnCompetitionMasterClicked"/>
+                            <Button Text="Participant Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnParticipantMasterClicked"/>
+                            <Button Text="State Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnStateMasterClicked"/>
+                            <Button Text="City Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnCityMasterClicked"/>
+                             <Button Text="Result Entry" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnResultEntryClicked"/>
+                            <Button Text="Zone Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnZoneMasterClicked"/>
+                            <Button Text="School Master" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnSchoolMasterClicked"/>
+
+                        </VerticalStackLayout>
+                    </toolkit:Expander>
+
+                    <!-- Reports Section -->
+                    <toolkit:Expander>
+                        <toolkit:Expander.Header>
+                            <Label Text="Reports" FontAttributes="Bold" FontSize="16" Padding="0,0,0,20" />
+                        </toolkit:Expander.Header>
+                        <VerticalStackLayout Padding="10,0" Spacing="6">
+                            <Button Text="Participant List" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnParticipantListClicked"/>
+                            <Button Text="Result Report" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnReportResultClicked"/>
+                            <Button Text="Certificate" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnCertificateClicked"/>
+                            <Button Text="All Participants" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnAllParticipantListClicked"/>
+                            <Button Text="District Points List" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnDistrictWisePointsListClicked"/>
+                            <Button Text="District Participant List" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnDistrictParticipantListClicked"/>
+                            <Button Text="Score Card" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnScoreCardClicked"/>
+                            <Button Text="Event Status" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnEventStatusClicked"/>
+                        </VerticalStackLayout>
+                    </toolkit:Expander>
+
+                    <!-- Participant Management Section -->
+                    <toolkit:Expander>
+                        <toolkit:Expander.Header>
+                            <Label Text="Participant Management" FontAttributes="Bold"  FontSize="16" Padding="0,0,0,20"/>
+                        </toolkit:Expander.Header>
+                        <VerticalStackLayout Padding="10,0" Spacing="6">
+                            <Button Text="Import Participants" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnImportParticipantsClicked"/>
+                            <Button Text="Manage Participants" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnManageParticipantsClicked"/>
+                        </VerticalStackLayout>
+                    </toolkit:Expander>
+
+                    <toolkit:Expander >
+                        <toolkit:Expander.Header>
+                            <Label Text="All" FontAttributes="Bold" FontSize="16" Padding="0,0,0,20" />
+                        </toolkit:Expander.Header>
+                        <VerticalStackLayout Padding="10,0" Spacing="6">
+                            <Button Text="MainMenu" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnMainMenuClicked"/>
+                            <Button Text="DashBoard" FontSize="16" TextColor="Black"
+                                    BackgroundColor="White" FontAttributes="None" Clicked="OnDashboardClicked"/>
+                        </VerticalStackLayout>
+                    </toolkit:Expander>
+
+
+                </VerticalStackLayout>
+            </ScrollView>
+        </DataTemplate>
+    </Shell.FlyoutContentTemplate>
+
+    <!-- ✅ Flyout Footer -->
+    <Shell.FlyoutFooter>
+        <StackLayout Padding="20">
+            <Button Text="Logout"
+                    Command="{Binding SignOutCommand}"
+                    BackgroundColor="#31ADE3"
+                    TextColor="White"/>
+        </StackLayout>
+    </Shell.FlyoutFooter>
+
+</Shell>

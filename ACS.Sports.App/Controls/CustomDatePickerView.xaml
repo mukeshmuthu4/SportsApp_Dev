@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACS.Sports.App.Controls.CustomDatePickerView">
+
+    <Frame BorderColor="Black"
+           CornerRadius="20"
+           Padding="0"
+           HeightRequest="40"
+           HasShadow="False"
+           BackgroundColor="Transparent">
+
+        <Grid ColumnDefinitions="*,Auto"
+              VerticalOptions="Center"
+              Padding="0"
+              Margin="0"
+              BackgroundColor="Transparent">
+
+            <!-- Editable Date Entry -->
+            <Entry x:Name="DateEntry"
+                   StyleId="NoUnderlineEntry"
+                   Placeholder="dd/mm/yyyy"
+                   FontSize="16"
+                   BackgroundColor="Transparent"
+                   VerticalOptions="Center"
+                   Margin="10,0,0,0"
+                   TextChanged="OnEntryTextChanged"/>
+
+            <!-- Calendar Icon -->
+            <Button Text="🗓️"
+                         WidthRequest="35"
+                         HeightRequest="35"
+                         BackgroundColor="Transparent"
+                         Padding="0"
+                         Margin="5,0,10,0"
+                         Clicked="OnIconClicked"
+                         HorizontalOptions="End"
+                         VerticalOptions="Center"
+                         Grid.Column="1"/>
+        </Grid>
+    </Frame>
+</ContentView>

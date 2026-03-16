@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+             x:Class="ACS.Sports.App.MainMenu"
+             BackgroundColor="#f0f0f0"
+             Title="Main Menu">
+
+    <ScrollView>
+        <Grid Padding="10" RowSpacing="10" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <!-- 11 rows -->
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Row 0 -->
+            <Frame Grid.Row="0" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="ageGroupMasterButton"
+                    Source="age_master.png"
+                    Clicked="ageGroupMasterButton_Clicked"
+                    Text="Age Group Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="0" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="gamesMasterButton"
+                    Source="game_master.png"
+                    Clicked="gamesMasterButton_Clicked"
+                    Text="Games Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 1 -->
+            <Frame Grid.Row="1" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="participantMasterButton"
+                    Source="participant_master.png"
+                    Clicked="participantMasterButton_Clicked"
+                    Text="Participant Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="1" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="competitionMasterButton"
+                    Source="competition_master.png"
+                    Clicked="competitionMasterButton_Clicked"
+                    Text="Competition Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 2 -->
+            <Frame Grid.Row="2" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="sportsSettingsButton"
+                    Source="sports_setting.png"
+                    Clicked="sportsSettingsButton_Clicked"
+                    Text="Sports Settings"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="2" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="cityMasterButton"
+                    Source="city_master.png"
+                    Clicked="cityMasterButton_Clicked"
+                    Text="City Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 3 -->
+            <Frame Grid.Row="3" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="stateMasterButton"
+                    Source="state_master.png"
+                    Clicked="stateMasterButton_Clicked"
+                    Text="State Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="3" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="zoneMasterButton"
+                    Source="zone.png"
+                    Clicked="zoneMasterButton_Clicked"
+                    Text="Zone Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 4 -->
+            <Frame Grid.Row="4" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="schoolMasterButton"
+                    Source="school.png"
+                    Clicked="schoolMasterButton_Clicked"
+                    Text="School Master"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="4" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="resultButton"
+                    Source="result.png"
+                    Clicked="resultButton_Clicked"
+                    Text="Result Entry"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 5 -->
+            <Frame Grid.Row="5" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="participantListButton"
+                    Source="participantlist.png"
+                    Clicked="participantListButton_Clicked"
+                    Text="Participant List"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="5" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="reportResultButton"
+                    Source="reportresult.png"
+                    Clicked="reportResultButton_Clicked"
+                    Text="Report Result"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 6 -->
+            <Frame Grid.Row="6" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="certificateButton"
+                    Source="certificate.png"
+                    Clicked="certificateButton_Clicked"
+                    Text="Certificate"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="6" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="allParticipantListButton"
+                    Source="allparticipants.png"
+                    Clicked="allParticipantListButton_Clicked"
+                    Text="All Participant List"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 7 -->
+            <Frame Grid.Row="7" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="districtWisePointsListButton"
+                    Source="district_points.png"
+                    Clicked="districtWisePointsListButton_Clicked"
+                    Text="District Wise Points List"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="7" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="eventStatusButton"
+                    Source="event_status.png"
+                    Clicked="eventStatusButton_Clicked"
+                    Text="Event Status"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 8 -->
+            <Frame Grid.Row="8" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="scoreCardButton"
+                    Source="score_card.png"
+                    Clicked="scoreCardButton_Clicked"
+                    Text="Score Card"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="8" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="districtParticipantListButton"
+                    Source="district_wise.png"
+                    Clicked="districtParticipantListButton_Clicked"
+                    Text="District Participant List"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 9 -->
+            <Frame Grid.Row="9" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="heatsReportButton"
+                    Source="heatreport.png"
+                    Clicked="HeatsReportButton_Clicked"
+                    Text="Heats Report"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <Frame Grid.Row="9" Grid.Column="1" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="importParticipantsButton"
+                    Source="importuser.png"
+                    Clicked="ImportParticipantsButton_Clicked"
+                    Text="Import Participants"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+            <!-- Row 10 -->
+            <Frame Grid.Row="10" Grid.Column="0" CornerRadius="15" HasShadow="True" BackgroundColor="White" Padding="10">
+                <ctrl:ACSImageTextButton
+                    x:Name="manageParticipantsButton"
+                    Source="manageparticipants.png"
+                    Clicked="ManageParticipantsButton_Clicked"
+                    Text="Manage Participants"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+            </Frame>
+
+        </Grid>
+    </ScrollView>
+</ContentPage>

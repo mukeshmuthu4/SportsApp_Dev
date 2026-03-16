@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACS.Sports.App.Controls.ACSBarcodeEntry"
+             xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls">
+
+    <Grid ColumnSpacing="0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="35"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Entry x:Name="barcodeEntry" 
+                                   HorizontalTextAlignment="Center" 
+                                   Placeholder="scan/enter barcode" 
+                                   Completed="BarcodeEntry_Completed" 
+                                   Focused="barcodeEntry_Focused"
+                                   Style="{StaticResource DefaultEntryStyle}" >
+        </Entry>
+
+        <!--<Button Grid.Column="1" Clicked="startBarcodeScanner_Clicked">...</Button>-->
+        <ImageButton Grid.Column="1" Source="barcode_scanner.png" Clicked="startBarcodeScanner_Clicked" BackgroundColor="Transparent"></ImageButton>
+    </Grid>
+
+</ContentView>

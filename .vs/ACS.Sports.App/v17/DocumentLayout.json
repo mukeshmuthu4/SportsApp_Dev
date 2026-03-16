@@ -1,0 +1,1699 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\Github\\ACS_SportsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reportview\\reportpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reportview\\reportpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reportview\\reportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reportview\\reportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\helpers\\acsappsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\helpers\\acsappsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.dal\\sportsappv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|solutionrelative:acs.sports.dal\\sportsappv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\entry\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\entry\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.dal\\dbcontext\\sportsappv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|solutionrelative:acs.sports.dal\\dbcontext\\sportsappv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\entry\\result.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\entry\\result.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reportview\\reportpageviewmodel .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reportview\\reportpageviewmodel .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\reportresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\reportresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.dal\\acs.sports.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|solutionrelative:acs.sports.dal\\acs.sports.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\acs.sports.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\acs.sports.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\participantmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\participantmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.dal\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6BB5C142-ACDB-48F1-B1B7-D178DC2F6858}|ACS.Sports.DAL\\ACS.Sports.DAL.csproj|solutionrelative:acs.sports.dal\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\scorecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\scorecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\allparticipantlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\allparticipantlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\reportresult.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\reportresult.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\eventstatus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\eventstatus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\datalookupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\datalookupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\agegroupmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\agegroupmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\participantmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\participantmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\participantmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\participantmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\manageparticipants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\manageparticipants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\gamessearchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\gamessearchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\importparticipants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\importparticipants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\entry\\result.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\entry\\result.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\importparticipantsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\importparticipantsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\competitionmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\competitionmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\manageparticipantsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\manageparticipantsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\certificateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\certificateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\gamesmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\gamesmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\datalookupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\datalookupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\sportssettings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\sportssettings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\districtparticipantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\districtparticipantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\agegroupmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\agegroupmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.CrossGen.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\districtwisepointslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\districtwisepointslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\participantmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\participantmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\scorecardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\scorecardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\desktopdashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\desktopdashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\gamessearchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\gamessearchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\mainmenu.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\mainmenu.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.123\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\desktopdashboardpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\desktopdashboardpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\eventstatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\eventstatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\eventstatus.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\eventstatus.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\scorecard.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\scorecard.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\reports\\reportresult.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\reports\\reportresult.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\agegroupmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\agegroupmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\pageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\pageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\loginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\loginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.308\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\participantmasterlistview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\participantmasterlistview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\ilookupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\ilookupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\zonemasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\zonemasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\citymasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\citymasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\schoolmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\schoolmasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\statemasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\statemasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\participantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\participantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\helpers\\appflyouthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\helpers\\appflyouthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\helpers\\appusersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\helpers\\appusersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\FaceAttendanceApp\\Services\\CameraService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\Models\\UserModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\schoolmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\schoolmaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\importparticipants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\importparticipants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\zonemasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\zonemasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\competitionmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\competitionmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\statemasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\statemasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\zonemaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\zonemaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\statemaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\statemaster.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\schoolmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\schoolmasterlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.0\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.306\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui.core\\8.0.1\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\settingspassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\settingspassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\zonemasterlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\zonemasterlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\competitionmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\competitionmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\manageparticipants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\manageparticipants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\citymaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\citymaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\gamesmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\gamesmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\schoolmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\schoolmaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\schoolmasterlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\schoolmasterlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\statemaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\statemaster.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\zonemaster.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\zonemaster.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\statemasterlistview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\statemasterlistview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\appshell.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\appshell.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\pages\\datalookupview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\pages\\datalookupview.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\AppData\\Local\\Temp\\.vsdbgsrc\\205f56495bf9bc0848eecb8ed1a389eba1c61d2a\\WinRTGlobalVtableLookup.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\viewmodel\\reports\\allparticipantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\viewmodel\\reports\\allparticipantlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|d:\\workspace\\github\\acs_sportsapp\\acs.sports.app\\acs.sports.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{675C231C-2E7A-43DE-8354-AA14C8D77B97}|ACS.Sports.App\\ACS.Sports.App.csproj|solutionrelative:acs.sports.app\\acs.sports.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abnuser2\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ZoneMaster.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMaster.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ZoneMaster.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMaster.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ZoneMaster.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:34:44.032Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "SchoolMaster.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMaster.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SchoolMaster.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMaster.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SchoolMaster.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:35:00.511Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainMenu.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\MainMenu.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\MainMenu.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\MainMenu.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\MainMenu.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:24:36.739Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportPageViewModel .cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ReportView\\ReportPageViewModel .cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ReportView\\ReportPageViewModel .cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ReportView\\ReportPageViewModel .cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ReportView\\ReportPageViewModel .cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAewCYBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:49:36.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ACSAppSettings.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\ACSAppSettings.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Helpers\\ACSAppSettings.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\ACSAppSettings.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Helpers\\ACSAppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T07:51:28.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResultViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Entry\\ResultViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Entry\\ResultViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Entry\\ResultViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Entry\\ResultViewModel.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAvwIYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:06:56.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Result.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Entry\\Result.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Entry\\Result.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Entry\\Result.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Entry\\Result.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:12:09.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SportsAppV2Context.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\SportsAppV2Context.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.DAL\\SportsAppV2Context.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\SportsAppV2Context.cs",
+              "RelativeToolTip": "ACS.Sports.DAL\\SportsAppV2Context.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:10:11.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportPage.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T07:49:48.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportResultViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ReportResultViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\ReportResultViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ReportResultViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\ReportResultViewModel.cs",
+              "ViewState": "AgIAAIABAAAAAAAAAIA4wJcBAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:27:48.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportPage.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ReportView\\ReportPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T07:49:45.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAEVAAAAAAAAAIAwwA4VAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-27T12:39:18.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SportsAppV2Context.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\DBContext\\SportsAppV2Context.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.DAL\\DBContext\\SportsAppV2Context.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\DBContext\\SportsAppV2Context.cs",
+              "RelativeToolTip": "ACS.Sports.DAL\\DBContext\\SportsAppV2Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:10:04.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\LoginPage.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\LoginPage.xaml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAIkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-10T10:17:29.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportResult.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-24T10:42:27.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllParticipantList.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\AllParticipantList.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\AllParticipantList.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\AllParticipantList.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\AllParticipantList.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T11:08:41.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ParticipantMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ParticipantMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ParticipantMaster.xaml.cs",
+              "ViewState": "AgIAALYBAAAAAAAAAAAQwMEBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:33:18.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ACS.Sports.DAL.csproj",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\ACS.Sports.DAL.csproj",
+              "RelativeDocumentMoniker": "ACS.Sports.DAL\\ACS.Sports.DAL.csproj",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\ACS.Sports.DAL.csproj",
+              "RelativeToolTip": "ACS.Sports.DAL\\ACS.Sports.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-18T06:22:29.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ACS.Sports.App.csproj",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ACS.Sports.App.csproj",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ACS.Sports.App.csproj",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ACS.Sports.App.csproj",
+              "RelativeToolTip": "ACS.Sports.App\\ACS.Sports.App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T10:44:26.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EventStatus.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-24T11:39:02.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ScoreCard.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-24T11:26:50.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "efpt.config.json",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\efpt.config.json",
+              "RelativeDocumentMoniker": "ACS.Sports.DAL\\efpt.config.json",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.DAL\\efpt.config.json",
+              "RelativeToolTip": "ACS.Sports.DAL\\efpt.config.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T06:29:03.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\App.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\App.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\App.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T06:15:45.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\AppShell.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\AppShell.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\AppShell.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T06:10:35.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DataLookupView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DataLookupView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\DataLookupView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DataLookupView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\DataLookupView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-18T06:30:04.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AgeGroupMaster.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\AgeGroupMaster.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\AgeGroupMaster.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\AgeGroupMaster.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\AgeGroupMaster.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-12T08:06:06.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ParticipantMaster.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMaster.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ParticipantMaster.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMaster.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ParticipantMaster.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T12:00:39.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ParticipantMasterListView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:52:46.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ManageParticipants.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ManageParticipants.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ManageParticipants.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ManageParticipants.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ManageParticipants.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T12:50:32.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GamesSearchPage.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesSearchPage.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\GamesSearchPage.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesSearchPage.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\GamesSearchPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T13:03:27.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ImportParticipants.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ImportParticipants.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ImportParticipants.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ImportParticipants.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ImportParticipants.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T09:53:23.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Result.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Entry\\Result.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Entry\\Result.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Entry\\Result.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Entry\\Result.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-16T10:05:07.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ImportParticipantsViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ImportParticipantsViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ImportParticipantsViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ImportParticipantsViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ImportParticipantsViewModel.cs",
+              "ViewState": "AgIAANEBAAAAAAAAAAAgwN0BAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:49:56.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CompetitionMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\CompetitionMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\CompetitionMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\CompetitionMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\CompetitionMasterViewModel.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAgwNUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:15:20.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPkAAAAAAAAAAADgvwkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-18T06:25:00.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ManageParticipantsViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ManageParticipantsViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ManageParticipantsViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ManageParticipantsViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ManageParticipantsViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:21:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CertificateViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\CertificateViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\CertificateViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\CertificateViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\CertificateViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:29:28.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GamesMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\GamesMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\GamesMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\GamesMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\GamesMasterViewModel.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAQwKMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:19:27.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DataLookupViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\DataLookupViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\DataLookupViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\DataLookupViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\DataLookupViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:15:20.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SportsSettings.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SportsSettings.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SportsSettings.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SportsSettings.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SportsSettings.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:45:17.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DistrictParticipantListViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\DistrictParticipantListViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\DistrictParticipantListViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\DistrictParticipantListViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\DistrictParticipantListViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:25:37.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AgeGroupMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\AgeGroupMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\AgeGroupMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\AgeGroupMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\AgeGroupMasterViewModel.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAQwNkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:29:14.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Microsoft.NET.CrossGen.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.CrossGen.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.310\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.CrossGen.targets",
+              "ViewState": "AgIAAMUBAAAAAAAAAADgv9IBAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-18T06:15:25.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DistrictWisePointsListViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\DistrictWisePointsListViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\DistrictWisePointsListViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\DistrictWisePointsListViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\DistrictWisePointsListViewModel.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAowCsBAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:42:26.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ParticipantMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ParticipantMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ParticipantMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ParticipantMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ParticipantMasterViewModel.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAArwBoBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:17:36.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "ACS.Sports.App\\obj\\Debug\\net8.0-windows10.0.22621.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAD4vx0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:47:20.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ScoreCardViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ScoreCardViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\ScoreCardViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ScoreCardViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\ScoreCardViewModel.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAYwNIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T04:42:03.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\MauiProgram.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MauiProgram.cs",
+              "RelativeToolTip": "ACS.Sports.App\\MauiProgram.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAgwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:17:32.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DesktopDashboardPage.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T11:58:44.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GamesSearchPage.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesSearchPage.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\GamesSearchPage.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesSearchPage.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\GamesSearchPage.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:48:00.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\App.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\App.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:15:46.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.123\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.123\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-27T12:13:06.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MainMenu.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\MainMenu.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\MainMenu.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\MainMenu.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\MainMenu.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:33:59.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DesktopDashboardPage.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\DesktopDashboardPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:58:46.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EventStatusViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\EventStatusViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\EventStatusViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\EventStatusViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\EventStatusViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAvwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:36:20.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ScoreCard.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\ScoreCard.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T11:26:53.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EventStatus.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\EventStatus.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T11:39:05.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ReportResult.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\Reports\\ReportResult.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T10:42:31.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AgeGroupMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\AgeGroupMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\AgeGroupMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\AgeGroupMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\AgeGroupMaster.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAwwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:48:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAQwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:17:30.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PageViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\PageViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\PageViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\PageViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\PageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:41:07.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowH8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T07:45:04.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ParticipantMasterListView.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ParticipantMasterListView.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:40:21.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.308\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.308\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-10T11:49:41.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ILookupViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ILookupViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ILookupViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ILookupViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ILookupViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:39:17.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ZoneMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ZoneMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\ZoneMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\ZoneMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\ZoneMasterViewModel.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAIBJwJUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:37:30.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "StateMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\StateMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\StateMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\StateMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\StateMasterViewModel.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAiwK8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:38:12.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SchoolMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\SchoolMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\SchoolMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\SchoolMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\SchoolMasterViewModel.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAIBJwMgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:37:47.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CityMasterViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\CityMasterViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\CityMasterViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\CityMasterViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\CityMasterViewModel.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwJIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:48:45.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "UIHelper.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\UIHelper.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Helpers\\UIHelper.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\UIHelper.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Helpers\\UIHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:00:34.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ParticipantListViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ParticipantListViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\ParticipantListViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\ParticipantListViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\ParticipantListViewModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv1YBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:27:25.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ACS.Sports.App\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T06:29:02.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\Models\\UserModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:16:30.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AppUserSession.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\AppUserSession.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Helpers\\AppUserSession.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\AppUserSession.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Helpers\\AppUserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:28:23.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AppFlyoutHelper.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\AppFlyoutHelper.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Helpers\\AppFlyoutHelper.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Helpers\\AppFlyoutHelper.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Helpers\\AppFlyoutHelper.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:06:33.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CameraService.cs",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\FaceAttendanceApp\\Services\\CameraService.cs",
+              "ToolTip": "C:\\Users\\abnuser2\\Downloads\\FaceAttendanceApp_ArcFace\\FaceAttendanceApp\\Services\\CameraService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:16:41.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ImportParticipants.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ImportParticipants.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ImportParticipants.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ImportParticipants.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ImportParticipants.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:47:38.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ZoneMasterListView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMasterListView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ZoneMasterListView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMasterListView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ZoneMasterListView.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:55:45.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CompetitionMasterListView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CompetitionMasterListView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\CompetitionMasterListView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CompetitionMasterListView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\CompetitionMasterListView.xaml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T10:26:42.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "StateMasterListView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMasterListView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\StateMasterListView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMasterListView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\StateMasterListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:45:34.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "StateMaster.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMaster.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\StateMaster.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMaster.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\StateMaster.xaml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:36:35.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "SchoolMasterListView.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMasterListView.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SchoolMasterListView.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMasterListView.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SchoolMasterListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T07:56:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\MainPage.xaml",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MainPage.xaml",
+              "RelativeToolTip": "ACS.Sports.App\\MainPage.xaml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowDIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T06:10:42.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.0\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.0\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-27T06:43:53.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.306\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.306\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-27T06:42:33.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-15T10:44:49.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui.core\\8.0.1\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\abnuser2\\.nuget\\packages\\communitytoolkit.maui.core\\8.0.1\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-03T06:15:43.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-15T10:48:44.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "SettingsPassword.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SettingsPassword.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SettingsPassword.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SettingsPassword.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SettingsPassword.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:45:38.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ZoneMasterListView.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMasterListView.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ZoneMasterListView.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMasterListView.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ZoneMasterListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:56:35.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "CompetitionMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CompetitionMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\CompetitionMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CompetitionMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\CompetitionMaster.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAIBZwBAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:48:17.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "ManageParticipants.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ManageParticipants.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ManageParticipants.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ManageParticipants.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ManageParticipants.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAApwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:46:24.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "GamesMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\GamesMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\GamesMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\GamesMaster.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:48:05.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "CityMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CityMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\CityMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\CityMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\CityMaster.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:48:27.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "SchoolMasterListView.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMasterListView.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SchoolMasterListView.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMasterListView.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SchoolMasterListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:38:26.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "SchoolMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\SchoolMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\SchoolMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\SchoolMaster.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:20:29.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "ZoneMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\ZoneMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\ZoneMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\ZoneMaster.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:37:59.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "StateMaster.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMaster.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\StateMaster.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMaster.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\StateMaster.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:50:51.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "StateMasterListView.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMasterListView.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\StateMasterListView.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\StateMasterListView.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\StateMasterListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:56:33.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\AppShell.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\AppShell.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\AppShell.xaml.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAIwIcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:10:38.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\MainPage.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\MainPage.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\MainPage.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:14:53.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "DataLookupView.xaml.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DataLookupView.xaml.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\Pages\\DataLookupView.xaml.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\Pages\\DataLookupView.xaml.cs",
+              "RelativeToolTip": "ACS.Sports.App\\Pages\\DataLookupView.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:30:15.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.FrameworkReferenceResolution.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-15T08:29:19.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "WinRTGlobalVtableLookup.g.cs",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\AppData\\Local\\Temp\\.vsdbgsrc\\205f56495bf9bc0848eecb8ed1a389eba1c61d2a\\WinRTGlobalVtableLookup.g.cs",
+              "ToolTip": "C:\\Users\\abnuser2\\AppData\\Local\\Temp\\.vsdbgsrc\\205f56495bf9bc0848eecb8ed1a389eba1c61d2a\\WinRTGlobalVtableLookup.g.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T05:46:40.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "AllParticipantListViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\AllParticipantListViewModel.cs",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ViewModel\\Reports\\AllParticipantListViewModel.cs",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ViewModel\\Reports\\AllParticipantListViewModel.cs",
+              "RelativeToolTip": "ACS.Sports.App\\ViewModel\\Reports\\AllParticipantListViewModel.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:32:20.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "ACS.Sports.App",
+              "DocumentMoniker": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ACS.Sports.App.csproj",
+              "RelativeDocumentMoniker": "ACS.Sports.App\\ACS.Sports.App.csproj",
+              "ToolTip": "D:\\Workspace\\Github\\ACS_SportsApp\\ACS.Sports.App\\ACS.Sports.App.csproj",
+              "RelativeToolTip": "ACS.Sports.App\\ACS.Sports.App.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T08:21:37.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "Microsoft.Maui.Resizetizer.After.targets",
+              "DocumentMoniker": "C:\\Users\\abnuser2\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ToolTip": "C:\\Users\\abnuser2\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-15T08:24:42.048Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

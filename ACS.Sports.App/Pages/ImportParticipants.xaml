@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:ACSBasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACS.Sports.App.Pages.ImportParticipants"
+             xmlns:telerik="http://schemas.telerik.com/2022/xaml/maui"
+             xmlns:local="clr-namespace:ACS.Sports.App.Pages"
+             xmlns:ctrl="clr-namespace:ACS.Sports.App.Controls"
+             xmlns:viewmodel="clr-namespace:ACS.Sports.App.ViewModel"
+             x:DataType="viewmodel:ImportParticipantsViewModel"
+             Title="Import Participants">
+    <Grid RowSpacing="5" ColumnSpacing="20" Padding="10,10,10,5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="20"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Competition :"/>
+        <telerik:RadComboBox Grid.Row="0" Grid.Column="1"
+                      Style="{StaticResource defaultRadComboBox}"
+                      x:Name="competitionEntry"
+                      SelectedItem="{Binding SelectedcompetitionID}"
+                      ItemsSource="{Binding competitionID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                      IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="1" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="State :"/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="1"
+               Style="{StaticResource defaultRadComboBox}"
+               x:Name="stateEntry"
+               SelectedItem="{Binding SelectedstateID}"
+               ItemsSource="{Binding stateID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+               IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="1" Grid.Column="2" HorizontalOptions="EndAndExpand" Text="City :"/>
+        <telerik:RadComboBox Grid.Row="1" Grid.Column="3"
+                     Style="{StaticResource defaultRadComboBox}"
+                     x:Name="cityEntry"
+                     SelectedItem="{Binding SelectedcityID}"
+                     ItemsSource="{Binding cityID}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"
+                     IsEditable="True">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="2" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="Gender :"/>
+        <telerik:RadComboBox Grid.Row="2" Grid.Column="1"
+                     Style="{StaticResource defaultRadComboBox}"
+                     x:Name="genderEntry"
+                     SelectedItem="{Binding SelectedGender}"
+                             IsFilteringEnabled="True"
+                            SearchMode="Contains"
+                            OpenOnFocus="True"  IsEditable="True"
+                     ItemsSource="{Binding GenderList}">
+        </telerik:RadComboBox>
+
+        <Label Grid.Row="2" Grid.Column="2" HorizontalOptions="EndAndExpand" Text="Zone :" />
+        <telerik:RadComboBox Grid.Row="2" Grid.Column="3"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="zoneEntry"
+                             SelectedItem="{Binding SelectedZoneID}"
+                             ItemsSource="{Binding ZoneIDList}"
+                             DisplayMemberPath="ZoneName"
+                             IsFilteringEnabled="True"
+                             SearchMode="Contains"
+                             OpenOnFocus="True"
+                             IsEditable="True" />
+
+        <!-- ✅ School -->
+        <!--<Label Grid.Row="3" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="School :" />
+        <telerik:RadComboBox Grid.Row="3" Grid.Column="1"
+                             Style="{StaticResource defaultRadComboBox}"
+                             x:Name="schoolEntry"
+                             SelectedItem="{Binding SelectedSchoolID}"
+                             ItemsSource="{Binding SchoolIDList}"
+                             DisplayMemberPath="SchoolName"
+                             IsFilteringEnabled="True"
+                             SearchMode="Contains"
+                             OpenOnFocus="True"
+                             IsEditable="True" />-->
+
+        <Label Grid.Row="3" Grid.Column="0" HorizontalOptions="EndAndExpand" Text="File Name :"/>
+        <telerik:RadButton Text="Select File"
+                   Grid.Row="3"
+                   Grid.Column="1"
+                   HorizontalOptions="StartAndExpand"
+                   Command="{Binding  PickAndLoadExcelCommand}"
+                   Style="{StaticResource primaryButton}"/>
+
+        <Label Grid.Row="4" Grid.Column="0" Text="Selected File:"
+       HorizontalOptions="EndAndExpand" />
+        <Label Grid.Row="4" Grid.Column="1" Text="{Binding SelectedFileName}"
+       HorizontalOptions="StartAndExpand" />
+       
+        
+        <!-- Imported File Data Grid (Visible when file is selected) -->
+        <!--<Frame Grid.Row="5" Grid.ColumnSpan="4" HeightRequest="650" BorderColor="Black" HasShadow="True" VerticalOptions="FillAndExpand">
+            <ScrollView>
+                <Grid x:Name="ImportedFileDataGrid"
+                  RowSpacing="5" Grid.ColumnSpan="5"
+                  ColumnSpacing="10"
+                  IsVisible="{Binding IsFileImported}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        --><!-- Define other row definitions if necessary --><!--
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid.ColumnDefinitions>
+                        --><!-- Define the column definitions dynamically, based on your imported data --><!--
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <CollectionView ItemsSource="{Binding ImportedFileData}">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Grid RowDefinitions="Auto"
+                                  ColumnDefinitions="Auto, *, *, *,*, *, *, *">
+                                    --><!-- Dynamically map columns to each column's item --><!--
+                                    <Label Text="{Binding [0]}" Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [1]}" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [2]}" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [3]}" Grid.Row="0" Grid.Column="3" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [4]}" Grid.Row="0" Grid.Column="4" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [5]}" Grid.Row="0" Grid.Column="5" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [6]}" Grid.Row="0" Grid.Column="6" HorizontalOptions="StartAndExpand"/>
+                                    <Label Text="{Binding [7]}" Grid.Row="0" Grid.Column="7" HorizontalOptions="StartAndExpand"/>
+                                </Grid>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </Grid>
+            </ScrollView>
+        </Frame>-->
+        <Frame Grid.Row="5" Grid.ColumnSpan="4" BorderColor="Black" HasShadow="True" HeightRequest="650" VerticalOptions="FillAndExpand">
+            <ScrollView>
+              
+                <!--<telerik:RadDataGrid ItemsSource="{Binding Participants}" AutoGenerateColumns="False">
+                    <telerik:RadDataGrid.Columns>
+                        <telerik:DataGridTextColumn PropertyName="ParticipantID" HeaderText="ID" />
+                        <telerik:DataGridTextColumn PropertyName="ParticipantCode" HeaderText="Code" />
+                        <telerik:DataGridTextColumn PropertyName="ParticipantName" HeaderText="Name" />
+                        <telerik:DataGridTextColumn PropertyName="FatherName" HeaderText="Father" />
+                        <telerik:DataGridTextColumn PropertyName="GroupID" HeaderText="Group ID" />
+                        <telerik:DataGridTextColumn PropertyName="DOB" HeaderText="DOB" />
+                        <telerik:DataGridTextColumn PropertyName="Gender" HeaderText="Gender" />
+                        <telerik:DataGridTextColumn PropertyName="MobileNo" HeaderText="Mobile" />
+                        <telerik:DataGridTextColumn PropertyName="Address1" HeaderText="Address 1" />
+                        <telerik:DataGridTextColumn PropertyName="Address2" HeaderText="Address 2" />
+                        <telerik:DataGridTextColumn PropertyName="Area" HeaderText="Area" />
+                        <telerik:DataGridTextColumn PropertyName="CityID" HeaderText="City" />
+                        <telerik:DataGridTextColumn PropertyName="StateID" HeaderText="State" />
+                        <telerik:DataGridTextColumn PropertyName="Country" HeaderText="Country" />
+                        <telerik:DataGridTextColumn PropertyName="CompetitionID" HeaderText="Competition" />
+                        <telerik:DataGridTextColumn PropertyName="CreatedDate" HeaderText="Created" />
+                        <telerik:DataGridTextColumn PropertyName="School" HeaderText="School" />
+                        <telerik:DataGridTextColumn PropertyName="StandardName" HeaderText="Standard" />
+                        <telerik:DataGridTextColumn PropertyName="AdmissionNo" HeaderText="Admission" />
+                        <telerik:DataGridTextColumn PropertyName="PhotoNo" HeaderText="Photo" />
+                    </telerik:RadDataGrid.Columns>
+                </telerik:RadDataGrid>-->
+                <telerik:RadDataGrid ItemsSource="{Binding GridData}"
+                                     UserEditMode="Cell"  
+                                     AutoGenerateColumns="False">
+                    <telerik:RadDataGrid.Columns>
+                        <telerik:DataGridTextColumn PropertyName="SNO" HeaderText="SNO" IsVisible="False" />
+                        <telerik:DataGridTextColumn PropertyName="Name" HeaderText="Name" />
+                        <telerik:DataGridTextColumn PropertyName="DOB" HeaderText="DOB" />
+                        <telerik:DataGridTextColumn PropertyName="AgeGroup" HeaderText="AgeGroup" />
+                        <telerik:DataGridTextColumn PropertyName="FathersName" HeaderText="FathersName" />
+                        <telerik:DataGridTextColumn PropertyName="UIDNo" HeaderText="UIDNo" />
+                        <telerik:DataGridTextColumn PropertyName="EmisNo" HeaderText="EmisNo" />
+                        <telerik:DataGridTextColumn PropertyName="Class" HeaderText="Class" />
+                        <telerik:DataGridTextColumn PropertyName="School" HeaderText="School" />
+                        <telerik:DataGridTextColumn PropertyName="Event1" HeaderText="Event1" />
+                        <telerik:DataGridTextColumn PropertyName="Event2" HeaderText="Event2" />
+                        <telerik:DataGridTextColumn PropertyName="Event3" HeaderText="Event3" />
+                    </telerik:RadDataGrid.Columns>
+                </telerik:RadDataGrid>
+
+            </ScrollView>
+        </Frame>
+
+
+
+        <!-- Button Section -->
+        <Grid Grid.Row="4" Grid.Column="3" ColumnDefinitions="*,*,*" HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" ColumnSpacing="20"  Padding="10">
+            <!--<Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>-->
+            <Button Text="Cancel Upload" Margin="7"
+              Command="{Binding CancelUploadCommand}" 
+              Style="{StaticResource secondryButton}"
+              Grid.Row="4" Grid.Column="3"
+              HorizontalOptions="End" />    
+            <!-- Buttons -->
+            <Button x:Name="clearButton" Grid.Column="0"
+                    Command="{Binding ClearModelCommand}"
+                    Text="Clear"
+                    WidthRequest="100"
+                    VerticalOptions="Center"
+                    HorizontalOptions="CenterAndExpand"
+                    Style="{StaticResource secondryButton}" />
+
+
+
+            <Button x:Name="saveButton" Grid.Column="1"
+                    Command="{Binding ValidationCommand}"
+                    Text="Save"
+                    WidthRequest="100"
+                    VerticalOptions="Center"
+                    HorizontalOptions="CenterAndExpand"
+                    Style="{StaticResource tertiary}" />
+        </Grid>
+
+    </Grid>
+</local:ACSBasePage>
